@@ -47,7 +47,7 @@ class GrizzleEEnableSwitch(CoordinatorEntity, SwitchEntity):
 
     def __init__(self, coordinator):
         super().__init__(coordinator)
-        self._attr_name = "EVSE Enabled"
+        self._attr_name = "Charge Enabled"
         self._key = "evseEnabled"
         self._attr_unique_id = f"{self.coordinator.config_entry.entry_id}_evseEnabled"
 
